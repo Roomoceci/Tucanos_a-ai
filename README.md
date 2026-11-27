@@ -1,6 +1,6 @@
 # Tucanos Açaí
 
-Landing page da Tucanos Açaí, com catálogo de produtos do Norte do Pará e atendimento pelo WhatsApp no Santinho, Florianópolis.
+Landing page da Tucanos Açaí, com catálogo profissional de produtos alimentícios do Norte do Pará e atendimento pelo WhatsApp no Santinho, Florianópolis.
 
 ## Tecnologias
 
